@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\dal\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\dal\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\models\\student_crud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\models\\student_crud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|c:\\users\\dayal\\source\\repos\\ado .net\\ado .net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C21E6EEC-20F8-4176-9CB3-17EBE7DCCB43}|ADO .NET\\ADO .NET.csproj|solutionrelative:ado .net\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ADO .NET\\Views\\Home\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Delete.cshtml",
+              "RelativeToolTip": "ADO .NET\\Views\\Home\\Delete.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswDMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T12:02:26.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "ADO .NET\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "ADO .NET\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T12:01:45.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ADO .NET\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "ADO .NET\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T12:01:17.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ADO .NET\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ADO .NET\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDoAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T12:00:25.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Program.cs",
+              "RelativeDocumentMoniker": "ADO .NET\\Program.cs",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Program.cs",
+              "RelativeToolTip": "ADO .NET\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T07:57:06.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ADO .NET\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ADO .NET\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwCoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T06:27:12.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDal.cs",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\DAL\\StudentDal.cs",
+              "RelativeDocumentMoniker": "ADO .NET\\DAL\\StudentDal.cs",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\DAL\\StudentDal.cs",
+              "RelativeToolTip": "ADO .NET\\DAL\\StudentDal.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T05:29:48.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student_Crud.cs",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Models\\Student_Crud.cs",
+              "RelativeDocumentMoniker": "ADO .NET\\Models\\Student_Crud.cs",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\Models\\Student_Crud.cs",
+              "RelativeToolTip": "ADO .NET\\Models\\Student_Crud.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T17:38:06.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\appsettings.json",
+              "RelativeDocumentMoniker": "ADO .NET\\appsettings.json",
+              "ToolTip": "C:\\Users\\dayal\\source\\repos\\ADO .NET\\ADO .NET\\appsettings.json",
+              "RelativeToolTip": "ADO .NET\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T16:24:22.503Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
